@@ -7,7 +7,7 @@
       "release_date": "2027-10-19",
       "source_url": "https://www.booknotification.com/authors/jack-carr",
       "discovery_date": "2026-06-14T11:30:54.265957",
-      "last_checked": "2026-12-07T22:32:53.035225",
+      "last_checked": "2026-12-08T21:10:49.356556",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -40,7 +40,7 @@
       "release_date": "2027-03-23",
       "source_url": "https://www.booknotification.com/authors/lee-child",
       "discovery_date": "2026-07-28T11:17:28.984119",
-      "last_checked": "2026-12-07T22:32:53.035227",
+      "last_checked": "2026-12-08T21:10:49.356559",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -55,7 +55,7 @@
       "release_date": "2027-04-13",
       "source_url": "https://www.booknotification.com/authors/david-baldacci",
       "discovery_date": "2026-08-21T09:36:39.184420",
-      "last_checked": "2026-12-07T22:32:53.035230",
+      "last_checked": "2026-12-08T21:10:49.356562",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -70,7 +70,7 @@
       "release_date": "2027-05-04",
       "source_url": "https://www.booknotification.com/authors/michael-connelly",
       "discovery_date": "2026-10-16T13:46:43.712670",
-      "last_checked": "2026-12-07T22:32:53.035232",
+      "last_checked": "2026-12-08T21:10:49.356564",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -281,7 +281,7 @@
       "release_date": "2027-04-13",
       "source_url": "https://www.booknotification.com/authors/jack-carr",
       "discovery_date": "2026-11-25T18:59:24.669141",
-      "last_checked": "2026-12-07T22:32:53.035219",
+      "last_checked": "2026-12-08T21:10:49.356551",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -290,5 +290,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-07T22:32:53.035330"
+  "last_updated": "2026-12-08T21:10:49.356661"
 }
