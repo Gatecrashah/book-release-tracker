@@ -7,7 +7,7 @@
       "release_date": "2027-10-19",
       "source_url": "https://www.booknotification.com/authors/jack-carr",
       "discovery_date": "2026-06-14T11:30:54.265957",
-      "last_checked": "2026-12-13T00:56:03.562517",
+      "last_checked": "2026-12-14T00:35:40.626240",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -40,7 +40,7 @@
       "release_date": "2027-03-23",
       "source_url": "https://www.booknotification.com/authors/lee-child",
       "discovery_date": "2026-07-28T11:17:28.984119",
-      "last_checked": "2026-12-13T00:56:03.562518",
+      "last_checked": "2026-12-14T00:35:40.626243",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -55,7 +55,7 @@
       "release_date": "2027-04-13",
       "source_url": "https://www.booknotification.com/authors/david-baldacci",
       "discovery_date": "2026-08-21T09:36:39.184420",
-      "last_checked": "2026-12-13T00:56:03.562519",
+      "last_checked": "2026-12-14T00:35:40.626244",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -70,7 +70,7 @@
       "release_date": "2027-05-04",
       "source_url": "https://www.booknotification.com/authors/michael-connelly",
       "discovery_date": "2026-10-16T13:46:43.712670",
-      "last_checked": "2026-12-13T00:56:03.562519",
+      "last_checked": "2026-12-14T00:35:40.626246",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -252,36 +252,13 @@
       ]
     },
     {
-      "id": "brandon_sanderson_songs_of_the_dead",
-      "title": "Songs of the Dead",
-      "author": "Brandon Sanderson",
-      "release_date": "2026-06-16",
-      "source_url": "https://www.booknotification.com/authors/brandon-sanderson",
-      "discovery_date": "2025-11-13T09:23:13.812780",
-      "last_checked": "2026-11-16T19:19:48.626331",
-      "notifications_sent": [
-        {
-          "type": "discovery",
-          "date": "2025-11-13T09:23:29.274505"
-        },
-        {
-          "type": "reminder",
-          "date": "2026-06-09T12:05:19.488425"
-        },
-        {
-          "type": "release_day",
-          "date": "2026-06-16T13:27:49.939108"
-        }
-      ]
-    },
-    {
       "id": "jack_carr_targeted_pan_am_103",
       "title": "Targeted: Pan Am 103",
       "author": "Jack Carr",
       "release_date": "2027-04-13",
       "source_url": "https://www.booknotification.com/authors/jack-carr",
       "discovery_date": "2026-11-25T18:59:24.669141",
-      "last_checked": "2026-12-13T00:56:03.562515",
+      "last_checked": "2026-12-14T00:35:40.626236",
       "notifications_sent": [
         {
           "type": "discovery",
@@ -290,5 +267,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-13T00:56:03.562566"
+  "last_updated": "2026-12-14T00:35:40.626477"
 }
