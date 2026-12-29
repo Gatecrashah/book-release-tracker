@@ -14,6 +14,7 @@ Some author pages have no such FAQ entry at all, which also means nothing is upc
 
 import logging
 import re
+import time
 from datetime import date, datetime
 from typing import Dict, List, Tuple
 
@@ -23,6 +24,8 @@ from bs4 import BeautifulSoup
 logger = logging.getLogger(__name__)
 
 BASE_URL = "https://www.booknotification.com"
+# Crawl-delay in https://www.booknotification.com/robots.txt
+CRAWL_DELAY_S = 3
 
 FAQ_QUESTION = re.compile(r'Are there upcoming new books by')
 NO_BOOKS_ANSWER = 'does not have any upcoming books'
@@ -75,7 +78,7 @@ class BookNotificationScraper:
 
     def scrape_page(self, url: str, timeout: int = 30) -> BeautifulSoup:
         """
-        Fetch a page.
+        Fetch a page, after the wait the site asks for between requests.
 
         Raises:
             requests.RequestException: if the page cannot be fetched
@@ -83,6 +86,7 @@ class BookNotificationScraper:
         """
         logger.info(f"Scraping page: {url}")
 
+        time.sleep(CRAWL_DELAY_S)
         response = self.session.get(url, timeout=timeout)
         response.raise_for_status()
         if response.url.rstrip('/') != url.rstrip('/'):
