@@ -101,6 +101,7 @@ def fetch_landing_on(final_url: str, monkeypatch):
     response._content = (FIXTURES / "lee-child.html").read_bytes()
     scraper = BookNotificationScraper()
     monkeypatch.setattr(scraper.session, "get", lambda url, timeout: response)
+    monkeypatch.setattr("time.sleep", lambda seconds: None)
     return scraper.scrape_page("https://www.booknotification.com/authors/lee-child")
 
 
@@ -110,3 +111,26 @@ def test_redirect_away_from_author_page_raises(monkeypatch):
 
     soup = fetch_landing_on("https://www.booknotification.com/authors/lee-child/", monkeypatch)
     assert "Are there upcoming new books by Lee Child?" in [h3.get_text() for h3 in soup.find_all("h3")]
+
+
+def test_waits_the_sites_crawl_delay_before_every_request(monkeypatch):
+    now = 0.0
+    requested_at = []
+
+    def sleep(seconds):
+        nonlocal now
+        now += seconds
+
+    def get(url, timeout):
+        requested_at.append(now)
+        response = requests.Response()
+        response.status_code, response.url, response._content = 200, url, b""
+        return response
+
+    monkeypatch.setattr("time.sleep", sleep)
+    for author in ("lee-child", "jack-carr", "jeffrey-archer"):
+        scraper = BookNotificationScraper()
+        monkeypatch.setattr(scraper.session, "get", get)
+        scraper.scrape_page(f"https://www.booknotification.com/authors/{author}")
+
+    assert [later - earlier for earlier, later in zip(requested_at, requested_at[1:])] == [3, 3]
